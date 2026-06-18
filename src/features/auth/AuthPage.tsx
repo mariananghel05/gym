@@ -51,7 +51,7 @@ export function AuthPage() {
     <div className="mx-auto flex min-h-screen max-w-sm flex-col justify-center px-6 py-10">
       <div className="mb-8 text-center">
         <img src="/logo.svg" alt="" className="mx-auto mb-3 h-16 w-16" />
-        <h1 className="text-2xl font-bold text-slate-50">Gym Simple</h1>
+        <h1 className="text-2xl font-bold text-slate-50">Gym</h1>
         <p className="mt-1 text-sm text-slate-400">
           Tempo-driven training, measured.
         </p>

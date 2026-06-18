@@ -9,7 +9,7 @@ export function SetupNotice() {
         Almost there
       </h1>
       <p className="mb-6 text-center text-sm text-slate-400">
-        Gym Simple needs a Supabase project for accounts and cloud sync.
+        Gym needs a Supabase project for accounts and cloud sync.
       </p>
       <Card className="space-y-3 text-sm text-slate-300">
         <p className="font-semibold text-slate-100">Quick setup</p>
