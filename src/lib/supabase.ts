@@ -11,8 +11,11 @@ const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
 export const isSupabaseConfigured = Boolean(url && anonKey)
 
 export const supabase = createClient(
-  url ?? 'https://placeholder.supabase.co',
-  anonKey ?? 'placeholder-anon-key',
+  // `||` (not `??`) so empty-string env values — e.g. an unset CI secret, which
+  // GitHub injects as "" — also fall back to the placeholder and show SetupNotice
+  // instead of throwing "supabaseUrl is required".
+  url || 'https://placeholder.supabase.co',
+  anonKey || 'placeholder-anon-key',
   {
     auth: {
       persistSession: true,
