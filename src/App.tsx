@@ -46,11 +46,15 @@ const SettingsPage = lazy(() =>
   })),
 )
 
+// Matches Vite's `base` (e.g. "/gym/" on GitHub Pages, "/" elsewhere) so routes
+// resolve correctly under a subpath.
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || undefined
+
 export default function App() {
   if (!isSupabaseConfigured) return <SetupNotice />
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <Suspense fallback={<CenterSpinner />}>
         <Routes>
           <Route path="/auth" element={<AuthPage />} />
