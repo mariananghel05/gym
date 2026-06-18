@@ -1,4 +1,4 @@
-# Nanometer — Tempo Trainer
+# Gym Simple
 
 A mobile-first **PWA** for metronome-driven workout tracking. Build exercises and
 workouts, run them with a **two-phase metronome**, and watch an **effort rating**

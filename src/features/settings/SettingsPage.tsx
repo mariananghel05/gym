@@ -82,7 +82,7 @@ export function SettingsPage() {
           </Button>
         </Card>
 
-        <p className="text-center text-xs text-slate-600">Nanometer · v1</p>
+        <p className="text-center text-xs text-slate-600">Gym Simple · v1</p>
       </div>
     </>
   )

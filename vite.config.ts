@@ -11,8 +11,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'favicon-32.png'],
       manifest: {
-        name: 'Nanometer — Tempo Trainer',
-        short_name: 'Nanometer',
+        name: 'Gym Simple',
+        short_name: 'Gym Simple',
         description:
           'Metronome-driven workout tracker with effort ratings and statistics.',
         theme_color: '#0f172a',
